@@ -1,8 +1,8 @@
 # Solo Hook — Make Solo Builders Click
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![Python](https://img.shields.io/badge/python-3.13-green)
-![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
+[![make.fun · u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69](https://make.fun/badge/u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69.svg)](https://make.fun/bounty/u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69)
+[![rank](https://make.fun/badge/u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69/janiyabautista613/solo-hook-dec15b/rank.svg)](https://make.fun/bounty/u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69)
+[![reward](https://make.fun/badge/u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69/janiyabautista613/solo-hook-dec15b/reward.svg)](https://make.fun/bounty/u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69)
 
 Entry for the make.fun bounty **"One-Line Hook: Make Solo Builders Click"**
 (`u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69`).
